@@ -3,6 +3,7 @@ package com.java.basics.dailypractice.day123;
 import java.util.HashSet;
 import java.util.Set;
 
+/* LeetCode #128 - Longest Consecutive Sequence (Medium) */
 public class LongestConsecutiveSequenceLogic {
 
     public int longestConsecutive(int[] nums) {
