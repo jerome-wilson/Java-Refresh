@@ -13,6 +13,7 @@ class TreeNode {
     }
 }
 
+/* LeetCode #230 - Kth Smallest Element in a BST (Medium) */
 public class KthSmallestElementInBSTLogic {
 
     public int kthSmallest(TreeNode root, int k) {
