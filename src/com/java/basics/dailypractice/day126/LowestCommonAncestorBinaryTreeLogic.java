@@ -10,6 +10,7 @@ class TreeNode {
     }
 }
 
+/* LeetCode #236 - Lowest Common Ancestor of a Binary Tree (Medium) */
 public class LowestCommonAncestorBinaryTreeLogic {
 
     public TreeNode lowestCommonAncestor(TreeNode root, TreeNode p, TreeNode q) {
