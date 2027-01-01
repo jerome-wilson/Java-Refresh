@@ -1,5 +1,6 @@
 package com.java.basics.dailypractice.day1;
 
+/* LeetCode #70 - Climbing Stairs (Easy) */
 public class ClimbingStairsLogic {
 
     public int climbStairs(int n) {
