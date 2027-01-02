@@ -1,5 +1,6 @@
 package com.java.basics.dailypractice.day2;
 
+/* LeetCode #198 - House Robber (Medium) */
 public class HouseRobberLogic {
 
     public int rob(int[] nums) {
